@@ -1,7 +1,6 @@
 #  Geovanna Lima
 
-
-Me chamo Geovanna Lima, sou estudante de Ciência da Computação na UFMA.
+Ciência da Computação (UFMA).
 
 
 ---
